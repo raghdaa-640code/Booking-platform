@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول - موقع الحجوزات</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #007BFF, #FFA500);
+      margin: 0;
+      direction: rtl;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 10px 20px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      color: blue;
+      margin: 0;
+    }
+
+    span {
+      color: orange;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: 20px;
+      color: blue;
+      border: 2px solid orange;
+      box-shadow: 0 0 10px darkorange;
+      padding: 5px 10px;
+      margin-left: 10px;
+    }
+
+    nav a:hover {
+      background-color: orange;
+      color: black;
+    }
+
+    nav a:active {
+      background-color: darkorange;
+      color: black;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .login-form {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      width: 320px;
+    }
+
+    .login-form h2 {
+      text-align: center;
+      color: #007BFF;
+      margin-bottom: 20px;
+    }
+
+    .login-form label {
+      display: block;
+      margin-top: 15px;
+      color: #333;
+    }
+
+    .login-form input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .login-form button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 20px;
+      background-color: #FFA500;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .login-form button:hover {
+      background-color: #e69500;
+    }
+
+    .login-form .link {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .login-form .link a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: #f1f1f1;
+      padding: 20px;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .social-icons {
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      margin: 0 10px;
+      display: inline-block;
+    }
+
+    .social-icons img {
+      width: 24px;
+      height: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div>
+        <a href="h1.html">home</a>
+        <a href="h2.html">service</a>
+        <a href="h3.html">contant</a>
+        <a href="h4.html">log in</a>
+      </div>
+      <h1>Booking <span>Platform</span></h1>
+    </nav>
+  </header>
+
+  <main>
+    <div class="login-form">
+      <h2>تسجيل الدخول</h2>
+      <form action="/login" method="post">
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">كلمة المرور:</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit">دخول</button>
+
+        <div class="link">
+          <a href="#">نسيت كلمة المرور؟</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Booking Platform</p>
+    <div class="social-icons">
+      <a href="#"><img src="t1.png" alt="icon1"></a>
+      <a href="#"><img src="t2.png" alt="icon2"></a>
+      <a href="#"><img src="t3.png" alt="icon3"></a>
+    </div>
+  </footer>
+
+</body>
+</html>
+ 
